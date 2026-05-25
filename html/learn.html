@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/learn.css">
+    <title>CryPito - Learn</title>
+</head>
+<body>
+    <div class="container">
+        <nav>
+            <div class="logo">Cry<span>Pi</span>to</div>
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="cryptocurrencies.html">Cryptocurrencies</a></li>
+                <li><a href="learn.html" class="active">Learn</a></li>
+                <li><a href="benefits.html">Benefits</a></li>
+                <li><a href="register.html">Register</a></li>
+            </ul>
+            <a href="#" class="btn">EN</a>
+        </nav>
+
+        <section class="hero-section">
+            <div class="section-title">
+                <h2 class="main-title">Frequently Asked Questions</h2>
+                <p class="sub-title">Get answers to the most common questions about cryptocurrency and blockchain technology.</p>
+            </div>
+            
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-header active">
+                        <h3 class="faq-question active">
+                            <span class="faq-icon active">+</span>
+                            What is Cryptocurrency
+                        </h3>
+                    </div>
+                    <div class="faq-answer show">
+                        <p>Cryptocurrency is a digital or virtual currency that uses cryptography for security, operates on decentralized networks called blockchains, and functions independently of central banks. Examples include Bitcoin, Ethereum, and thousands of other digital tokens.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-header">
+                        <h3 class="faq-question">
+                            <span class="faq-icon">+</span>
+                            How to buy crypto?
+                        </h3>
+                    </div>
+                    <div class="faq-answer">
+                        <p>You can purchase cryptocurrency through exchanges like Binance, Coinbase, or Kraken. Create an account, complete identity verification, deposit money using bank transfers or credit cards, and then place orders to buy your desired crypto.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-header">
+                        <h3 class="faq-question">
+                            <span class="faq-icon">+</span>
+                            Is crypto safe?
+                        </h3>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Cryptocurrency security depends on how you manage it. While blockchain technology is secure, exchanges and wallets can be vulnerable. Always use strong passwords, two-factor authentication, and consider hardware wallets for large holdings.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-header">
+                        <h3 class="faq-question">
+                            <span class="faq-icon">+</span>
+                            How to store my coins safely?
+                        </h3>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Store cryptocurrency in digital wallets such as hardware wallets (physical devices), software wallets (applications), web wallets (online services), or paper wallets (physical documents). Hardware wallets offer the highest security for large amounts.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+
+        <section class="guides-section">
+            <div class="section-title">
+                <h2 class="main-title">Beginner Guides</h2>
+                <p class="sub-title">Start your cryptocurrency journey with our comprehensive guides for beginners.</p>
+            </div>
+            
+            <div class="guides-grid" id="guides-container">
+          
+            </div>
+        </section>
+        
+        <section class="tips-section">
+            <div class="section-title">
+                <h2 class="main-title">Tips and Tricks</h2>
+                <p class="sub-title">Expert advice on buying, selling, and managing your cryptocurrency portfolio.</p>
+            </div>
+            
+            <div class="tabs-container">
+                <button class="tab-button active" onclick="showTips('buying')">Buying Tips</button>
+                <button class="tab-button" onclick="showTips('selling')">Selling Tips</button>
+                <button class="tab-button" onclick="showTips('portfolio')">Portfolio Tips</button>
+            </div>
+            
+            <div id="buying-tips" class="tips-content active">
+                <div class="tips-list">
+                    <div class="tip-item">
+                        <div class="tip-number">1</div>
+                        <div class="tip-content">
+                            <h4 class="tip-title">Research Before Investing</h4>
+                            <p>Thoroughly investigate any cryptocurrency before purchasing. Read the whitepaper, understand the project's purpose, and review the tokenomics.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="tip-item">
+                        <div class="tip-number">2</div>
+                        <div class="tip-content">
+                            <h4 class="tip-title">Use Dollar-Cost Averaging</h4>
+                            <p>Instead of investing all at once, spread purchases over time. This reduces the impact of volatility and eliminates the need to time the market.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="tip-item">
+                        <div class="tip-number">3</div>
+                        <div class="tip-content">
+                            <h4 class="tip-title">Compare Exchange Fees</h4>
+                            <p>Trading fees vary significantly between platforms. Consider withdrawal fees, deposit methods, and trading commissions.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="tip-item">
+                        <div class="tip-number">4</div>
+                        <div class="tip-content">
+                            <h4 class="tip-title">Buy During Market Dips</h4>
+                            <p>Consider purchasing when prices fall significantly. Look for strong projects with temporary price declines.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="tip-item">
+                        <div class="tip-number">5</div>
+                        <div class="tip-content">
+                            <h4 class="tip-title">Verify Wallet Addresses Carefully</h4>
+                            <p>Double-check addresses before sending cryptocurrency. Use the copy-paste function instead of typing addresses manually.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div id="selling-tips" class="tips-content">
+                <div class="tips-list">
+                    <div class="tip-item">
+                        <div class="tip-number">1</div>
+                        <div class="tip-content">
+                            <h4 class="tip-title">Have a Clear Exit Strategy</h4>
+                            <p>Determine price targets or time horizons for selling. Consider taking partial profits to reduce risk while maintaining upside potential.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="tip-item">
+                        <div class="tip-number">2</div>
+                        <div class="tip-content">
+                            <h4 class="tip-title">Understand Tax Implications</h4>
+                            <p>Cryptocurrency sales are taxable events in most countries. Keep detailed records of all transactions.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="tip-item">
+                        <div class="tip-number">3</div>
+                        <div class="tip-content">
+                            <h4 class="tip-title">Monitor Market Sentiment</h4>
+                            <p>Watch for signs of market euphoria, which often precede corrections. Pay attention to social media trends and search volume.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="tip-item">
+                        <div class="tip-number">4</div>
+                        <div class="tip-content">
+                            <h4 class="tip-title">Consider Stablecoins Instead of Fiat</h4>
+                            <p>Convert to stablecoins instead of completely exiting to fiat currency. This allows for quicker re-entry into the market when appropriate.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="tip-item">
+                        <div class="tip-number">5</div>
+                        <div class="tip-content">
+                            <h4 class="tip-title">Set Up Stop-Loss Orders</h4>
+                            <p>Automate selling at predetermined price levels. Protect gains during volatile periods and adjust stop-loss levels as prices increase.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div id="portfolio-tips" class="tips-content">
+                <div class="tips-list">
+                    <div class="tip-item">
+                        <div class="tip-number">1</div>
+                        <div class="tip-content">
+                            <h4 class="tip-title">Rebalance Regularly</h4>
+                            <p>Review your portfolio periodically (monthly or quarterly). Sell overperforming assets and buy underperforming ones to maintain your target allocation.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="tip-item">
+                        <div class="tip-number">2</div>
+                        <div class="tip-content">
+                            <h4 class="tip-title">Track Performance Properly</h4>
+                            <p>Use portfolio tracking tools that calculate performance metrics. Compare returns against benchmark indices like Bitcoin or total market cap.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="tip-item">
+                        <div class="tip-number">3</div>
+                        <div class="tip-content">
+                            <h4 class="tip-title">Diversify Strategically</h4>
+                            <p>Spread investments across different cryptocurrency categories including large-cap, mid-cap, and small-cap coins.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="tip-item">
+                        <div class="tip-number">4</div>
+                        <div class="tip-content">
+                            <h4 class="tip-title">Secure Your Portfolio</h4>
+                            <p>Use different storage solutions based on amount and frequency of use. Consider multi-signature solutions for large holdings.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="tip-item">
+                        <div class="tip-number">5</div>
+                        <div class="tip-content">
+                            <h4 class="tip-title">Stay Informed But Avoid Noise</h4>
+                            <p>Follow reliable news sources and project updates. Be selective about which influencers and analysts you follow.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <footer class="footer">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Contact Us</h3>
+                    <div class="contact-info">
+                        <p>Email: joquin@gmail.com</p>
+                        <p>Phone: +62 878 8869 1707 </p>
+                        <p>Address: Address 123 street</p>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <div class="quick-links">
+                        <a href="home.html">Home</a>
+                        <a href="cryptocurrencies.html">Cryptocurrencies</a>
+                        <a href="learn.html">Learn</a>
+                        <a href="benefits.html">Benefits</a>
+                        <a href="register.html">Register</a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Follow Us</h3>
+                    <div class="social-links">
+                        <a href="#" class="social-icon" >
+                            <img src="../img/facebook.png" alt="" width="24" height="24">
+                        </a>
+                        <a href="#" class="social-icon">
+                            <img src="../img/twitter.png" alt="" width="24" height="24">
+                        </a>
+                        <a href="#" class="social-icon">
+                            <img src="../img/instagram.png" alt="" width="24" height="24">
+                        </a>
+                        <a href="#" class="social-icon">
+                            <img src="../img/linkedin.png" alt="" width="24" height="24">
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>© 2023 CryPito. All rights reserved</p>
+            </div>
+    </div>
+
+    <script src="../js/learn.js"></script>
+</body>
+</html>

@@ -1,0 +1,225 @@
+.register{
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 80vh;
+    width: 100%;
+}
+
+h1{
+    font-size: 48px;
+    color: #fff;
+    text-align: center;
+}
+
+h1 span{
+    color: #ff960b;
+}
+
+form{
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 8px;
+    background: rgba(0, 0, 0, 0.3);
+    backdrop-filter: blur(5px);;
+    padding: 30px 40px;
+    border-radius: 12px;
+    width: 100%;
+    max-width: 400px;
+}
+
+label{
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 550;
+    color: rgb(82, 79, 79);
+}
+
+input[type='text'],
+input[type='password'],
+input[type='date'], input[type='email']{
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    transition: border-color 0.3s;
+}
+
+input[type="text"],
+input[type="password"],
+input[type="date"], input[type="email"]{
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    transition: border-color 0.3s;
+}
+
+input[type="text"],
+input[type="password"],
+input[type="date"], input[type="email"]{
+   border-color: #0077ff;
+   outline: none;
+}
+
+input[type="radio"],
+input[type="checkbox"]{
+  margin-right: 10px;
+}
+
+button{
+    width: 100%;
+    padding: 12px;
+    background-color: #0077ff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover{
+    background-color: #005fd1;
+}
+
+.footer {
+    background-color: transparent;
+    margin-top: 80px;
+    padding: 40px 0 0 0;
+    text-align: center;
+    padding: 30px 0;
+    color: #777;
+    border-top: 1px solid #eee;
+    margin-top: 50px;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px 40px 20px;
+}
+
+.footer-section h3 {
+    color: white;
+    font-size: 20px;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.contact-info p {
+    color: #D1D5DB;
+    margin-bottom: 8px;
+    line-height: 1.6;
+}
+
+.quick-links {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.quick-links a {
+    color: #D1D5DB;
+    text-decoration: none;
+    transition: color 0.3s;
+    line-height: 1.6;
+}
+
+.quick-links a:hover {
+     background: linear-gradient(90deg, #ff960b, #FFDC70);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.social-links {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.social-icon img{
+    text-decoration: none;
+    transition: transform 0.3s;
+    vertical-align: middle;
+}
+
+.social-icon img:hover {
+    transform: scale(1.5);
+}
+
+.footer-bottom {
+    background-color: transparent;
+    text-align: center;
+    padding: 15px 0;
+    color: #2D3748;
+    font-weight: 500;
+}
+
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    nav ul {
+        position: static;
+        transform: none;
+        flex-direction: column;
+        margin-top: 20px;
+        gap: 15px;
+    }
+
+    nav .btn {
+        display: inline-block;
+        margin-top: 20px;
+    }
+
+    .content {
+        margin-top: 50px;
+    }
+
+    .content h1 {
+        font-size: 42px;
+    }
+
+    .sign-up {
+        max-width: 100%;
+    }
+
+    .coins-wrapper {
+        flex-direction: column;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        text-align: center;
+    }
+
+    .social-links {
+        justify-content: center;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        text-align: center;
+    }
+
+    .social-links {
+        justify-content: center;
+
+    }
+}

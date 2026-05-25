@@ -1,0 +1,365 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif
+}
+
+.container {
+    width: 100%;
+    min-height: 100vh;
+    background-image: url(../img/background.png);
+    background-position: center;
+    background-size: cover;
+    padding: 0 7%;
+    color: #fff;
+    position: relative;
+    overflow: hidden;
+}
+
+nav {
+    width: 100%;
+    padding: 20px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+}
+
+.logo {
+    font-size: 25px;
+    cursor: pointer;
+    font-weight: bolder;
+}
+
+.logo span {
+    color: #FFDC70;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    gap: 30px;
+}
+
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bolder;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    background: linear-gradient(90deg, #ff960b, #FFDC70);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    border-bottom: 2px solid #FFDC70;
+}
+
+nav ul li a.active{
+    background: linear-gradient(90deg, #ff960b, #FFDC70);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    border-bottom: 2px solid #FFDC70;
+}
+
+nav .btn {
+    color: #fff;
+    text-decoration: none;
+    border: 1px solid #fff;
+    padding: 10px 30px;
+    border-radius: 20px;
+    transition: background 0.3s;
+}
+
+nav .btn:hover {
+    background: linear-gradient(90deg, #ff960b, #FFDC70);
+    border-color: transparent;
+}
+
+.content {
+    margin-top: 12%;
+    max-width: 700px;
+}
+
+.content h1 {
+    font-size: 76px;
+    margin-bottom: 20px;
+    line-height: 1.1;
+}
+
+.content p {
+    line-height: 1.5;
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+.content .btn {
+    display: inline-block;
+    background: linear-gradient(90deg, #ff960b, #FFDC70);
+    color: #fff;
+    text-decoration: none;
+    padding: 15px 30px;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: all 0.3s;
+}
+
+.content .btn:hover {
+    background: transparent;
+    color: #ff960b;
+    border: 1px solid #ff960b;
+}
+
+.sign-up {
+    margin-top: 5%;
+    max-width: 500px;
+}
+
+.sign-up p {
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.sign-up .btn {
+    display: inline-block;
+    background: linear-gradient(90deg, #ff960b, #FFDC70);
+    color: #fff;
+    text-decoration: none;
+    padding: 15px 30px;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: all 0.3s;
+}
+
+.sign-up .btn:hover {
+    background: transparent;
+    color: #ff960b;
+    border: 1px solid #ff960b;
+}
+
+.coin-list {
+    position: absolute;
+    bottom: 31%;
+    margin-left: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.coins-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.coin {
+    display: flex;
+    align-items: center;
+    padding: 15px 20px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 8px;
+    background: rgba(0, 0, 0, 0.3);
+    backdrop-filter: blur(5px);
+    transition: transform 0.3s;
+}
+
+.coin:hover {
+    transform: translateY(-5px);
+    border-color: #ff960b;
+}
+
+.coin img {
+    width: 40px;
+    margin-right: 10px;
+}
+
+.coin h3 {
+    color: #fff;
+    margin-bottom: 5px;
+    font-size: 16px;
+}
+
+.coin p {
+    background: linear-gradient(90deg, #ff960b, #FFDC70);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    font-weight: bold;
+}
+
+.coin-list .btn {
+    background: linear-gradient(90deg, #ff960b, #FFDC70);
+    color: #fff;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: all 0.3s;
+}
+
+.coin-list .btn:hover {
+    background: transparent;
+    color: #ff960b;
+    border: 1px solid #ff960b;
+}
+
+.footer {
+    background-color: transparent;
+    margin-top: 150px;
+    padding: 40px 0 0 0;
+    text-align: center;
+    padding: 30px 0;
+    color: #777;
+    border-top: 1px solid #eee;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px 40px 20px;
+}
+
+.footer-section h3 {
+    color: white;
+    font-size: 20px;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.contact-info p {
+    color: #D1D5DB;
+    margin-bottom: 8px;
+    line-height: 1.6;
+}
+
+.quick-links {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.quick-links a {
+    color: #D1D5DB;
+    text-decoration: none;
+    transition: color 0.3s;
+    line-height: 1.6;
+}
+
+.quick-links a:hover {
+     background: linear-gradient(90deg, #ff960b, #FFDC70);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.social-links {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.social-icon img{
+    text-decoration: none;
+    transition: transform 0.3s;
+    vertical-align: middle;
+}
+
+.social-icon img:hover {
+    transform: scale(1.5);
+}
+
+.footer-bottom {
+    background-color: transparent;
+    text-align: center;
+    padding: 15px 0;
+    color: #2D3748;
+    font-weight: 500;
+}
+
+
+@media (max-width: 1024px) {
+    .container {
+        padding: 0 5%;
+    }
+
+    .content h1 {
+        font-size: 60px;
+    }
+
+    nav ul {
+        gap: 20px;
+    }
+
+    .coin-list {
+        position: relative;
+        right: auto;
+        bottom: auto;
+        margin: 50px auto;
+    }
+}
+
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    nav ul {
+        position: static;
+        transform: none;
+        flex-direction: column;
+        margin-top: 20px;
+        gap: 15px;
+    }
+
+    nav .btn {
+        display: inline-block;
+        margin-top: 20px;
+    }
+
+    .content {
+        margin-top: 50px;
+    }
+
+    .content h1 {
+        font-size: 42px;
+    }
+
+    .sign-up {
+        max-width: 100%;
+    }
+
+    .coins-wrapper {
+        flex-direction: column;
+    }
+
+    .social-links {
+        justify-content: center;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        text-align: center;
+    }
+
+    .social-links {
+        justify-content: center;
+
+    }
+}
